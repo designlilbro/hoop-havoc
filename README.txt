@@ -1,7 +1,15 @@
-Hoop Havoc — ready-to-host website
+# Hoop Havoc
 
-This folder contains the game as index.html, ready for static hosting.
+A free arcade-style basketball game for the browser. Play against the CPU, challenge a friend, or take on the story campaign. Unlock a big roster of characters and build your team.
 
-To make it searchable online, it must first be published at a public web address. Then a search engine can crawl it; search results can take time and are not guaranteed. This workspace has not published it or created a public URL.
+## Controls
 
-For GitHub Pages, upload the contents of this folder to a GitHub repository and enable Pages in the repository's Settings. The site will then have a public URL. Keep index.html at the top level of the published folder.
+- Move: A / D
+- Jump: W
+- Shoot: F
+- Block or steal: E
+- Dunk near the hoop: Z
+
+The game runs in your browser. Your progress is saved locally on your device.
+
+Play online: https://designlilbro.github.io/hoop-havoc/
